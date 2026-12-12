@@ -26,6 +26,7 @@ body {
   overflow-x: clip;
 }
 img, svg { display: block; }
+img { max-width: 100%; height: auto; }
 a { color: inherit; }
 h1, h2, h3 { font-family: var(--display); font-weight: 600; line-height: 1.1; letter-spacing: -0.015em; margin: 0; }
 h1 { font-size: clamp(2.6rem, 5.5vw, 4.4rem); }
@@ -128,7 +129,7 @@ em { font-style: italic; color: var(--accent); }
 .section__sub { font-size: 1.12rem; color: var(--ink-soft); margin-top: 18px; }
 
 /* Case studies */
-.case { display: grid; grid-template-columns: 1.1fr 1fr; gap: 72px; align-items: center; }
+.case { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 72px; align-items: center; }
 .case + .case { margin-top: 112px; }
 .case--flip .case__visual { order: 2; }
 .case__kicker { font-size: .85rem; font-weight: 600; color: var(--accent); margin-bottom: 10px; }
@@ -204,7 +205,7 @@ a.case__visual:hover .browser { transform: translateY(-4px) scale(1.01); box-sha
 
 /* Responsive */
 @media (max-width: 960px) {
-  .hero__grid, .case, .why { grid-template-columns: 1fr; gap: 48px; }
+  .hero__grid, .case, .why { grid-template-columns: minmax(0, 1fr); gap: 48px; }
   .case--flip .case__visual { order: 0; }
   .services { grid-template-columns: 1fr 1fr; }
   .steps { grid-template-columns: 1fr 1fr; }
