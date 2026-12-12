@@ -225,3 +225,10 @@ a.case__visual:hover .browser { transform: translateY(-4px) scale(1.01); box-sha
   html { scroll-behavior: auto; }
 }
 .cta p a { color: inherit; font-weight: 600; text-underline-offset: 3px; }
+.badge {
+  display: inline-flex; align-items: center; gap: 6px; vertical-align: middle;
+  font: 600 .78rem/1 var(--sans); letter-spacing: .02em;
+  color: var(--green); background: hsl(150 45% 90%);
+  padding: 6px 12px; border-radius: 999px; margin-left: 10px; transform: translateY(-4px);
+}
+.badge::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--green); }
